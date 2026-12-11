@@ -9,7 +9,7 @@ source_location: "Batch 5, pasted Discord thread: Acts 15"
 raw_file: "(pasted Discord Acts 1-21, section 15)"
 scripture: [Acts 15, Acts 15:11, Acts 15:19, Amos 9:11-12]
 topics: [salvation, covenant-theology, church]
-related: [TN-0273, TN-0221]
+related: [TN-0221]
 lbcf: "Ch. 11: Of Justification; Ch. 19: Of the Law of God; Ch. 26: Of the Church"
 processed: 2026-12-10
 ---

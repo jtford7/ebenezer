@@ -89,9 +89,6 @@ Passages: Jer 31:31-34, Matt 28:19, Rom 6:3-4, Col 2:11-12
 ## Into the Old Testament (New ground)
 
 - 2025-08-06, TN-0087 Ecclesiastes 3:1-15: a time for everything: On Ecclesiastes 3 you remind yourself to spend more time in the Old Testament.
-- 2026-05-01, TN-0266 One-line chapter summaries, Genesis through Samuel (OTS5110): One-line summaries of every chapter from Genesis through Samuel.
-- 2026-06-29, TN-0271 Response to Dempster, Dominion and Dynasty (OTS5120): Dempster's Dominion and Dynasty: the Hebrew Bible as one story.
-- 2026-07-30, TN-0273 Salvation and obedience across both Testaments (OTS5120): Salvation and obedience as one story across both Testaments.
 
 **What Claude sees:** A reminder you wrote to yourself in 2025 became a seminary year. Your 2026 notes read the Old Testament as promise and the New as its fulfilment, which also explains your growing interest in covenant theology.
 

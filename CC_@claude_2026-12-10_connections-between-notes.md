@@ -40,8 +40,6 @@ Made 2026-12-10 by Claude (@claude). Claude read every note summary in Theology 
 - **TN-0287 Acts 12: James killed, Peter freed, Herod struck down** and **TN-0097 Daniel 3: the fiery furnace**  
  Acts 12 has James killed and Peter freed by an angel, in the same chapter. Shadrach, Meshach and Abednego had already answered why: God is able to deliver, but even if not, we will not bow.
 
-- **TN-0204 The canon and the Apocrypha (66 / 73 / ~76 books)** and **TN-0272 Response to Sailhamer, Bar-Efrat, Muilenburg and McKenzie (OTS5120)**  
- Your canon note says Protestants returned to an older canon. Sailhamer's work on the different Hebrew and Greek forms of Jeremiah shows that questions about the text's form are far older than the Reformation, and gives that argument more depth.
 
 ## The same idea in two places
 
@@ -60,8 +58,6 @@ Made 2026-12-10 by Claude (@claude). Claude read every note summary in Theology 
 - **TN-0056 1 Kings 18: Elijah and the prophets of Baal** and **TN-0049 Joshua 24:14-15 and Living Sent (Acts 1:8; Matt 22:37-39)**  
  Carmel and Shechem are the same scene centuries apart: a leader stands before Israel and makes them choose between the Lord and the gods of the land. Joshua says choose today; Elijah asks how long they will limp between two.
 
-- **TN-0263 "How Many is God?" Block on the Shema, Deuteronomy 6:4-5 (OTS5110)** and **TN-0097 Daniel 3: the fiery furnace**  
- Block reads the Shema as exclusive loyalty to the Lord alone. Shadrach, Meshach and Abednego are what that loyalty looks like when a king demands worship and the furnace is real.
 
 - **TN-0008 Daniel 1: New names, resolved not to defile himself** and **TN-0050 Living Sent: work, obedience, seeking the city's welfare**  
  Daniel 1 is Jeremiah's letter to the exiles lived out: Daniel serves Babylon well and seeks the city's welfare without letting it rename his heart. Your Living Sent notes describe the same posture for your own city.
@@ -69,8 +65,6 @@ Made 2026-12-10 by Claude (@claude). Claude read every note summary in Theology 
 - **TN-0082 Genesis 12:1-9: the promised one who blesses the nations** and **TN-0065 Acts 2:1-41: Pentecost**  
  Genesis 12 comes straight after Babel: the nations are scattered, then God promises Abram that all of them will be blessed. At Pentecost the scattered languages are heard all at once. Your Genesis note and your Acts note are two ends of one promise.
 
-- **TN-0149 John 14: the Father's house; the Father is greater** and **TN-0263 "How Many is God?" Block on the Shema, Deuteronomy 6:4-5 (OTS5110)**  
- Two of your notes wrestle with how many God is from opposite sides: John 14, where the Father is greater, and Block on the Shema. Both conclude the question is about relationship and loyalty more than arithmetic.
 
 - **TN-0174 Romans 7: the law and the wretched man** and **TN-0051 Philippians 3:12-16: pressing on**  
  Romans 7 and Philippians 3 are the same Paul admitting he has not arrived: the struggle with the flesh, and pressing on toward a goal not yet reached. Read together, they say honest struggle and forward motion belong together.
@@ -134,11 +128,7 @@ Made 2026-12-10 by Claude (@claude). Claude read every note summary in Theology 
 
 ## Your thinking grew
 
-- **TN-0271 Response to Dempster, Dominion and Dynasty (OTS5120)** and **TN-0082 Genesis 12:1-9: the promised one who blesses the nations**  
- In your Genesis 12 note you started reading the Old Testament for the promised one. Dempster's Dominion and Dynasty is that same reading done across the whole Hebrew Bible, from Adam's seed to David's son.
 
-- **TN-0087 Ecclesiastes 3:1-15: a time for everything** and **TN-0266 One-line chapter summaries, Genesis through Samuel (OTS5110)**  
- On Ecclesiastes 3 you wrote yourself a reminder to spend more time in the Old Testament. Your OTS5110 chapter summaries, Genesis through Samuel, are that reminder kept.
 
 - **TN-0216 How do we get to Heaven? Is there an answer?** and **TN-0211 Core tenets of Christianity**  
  In 2024 you ended your heaven question with I do not know, because I am not God. By 2026 your core tenets state salvation by grace through faith as a boundary. The humility stayed; the clarity grew.

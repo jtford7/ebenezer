@@ -9,7 +9,7 @@ source_location: "Liberty MA Christian Apologetics, THEO650"
 raw_file: "(copy)"
 scripture: [Ps 139:13-16, Jer 1:5, Gen 1:27, Exod 21:22-25, Luke 1:41-44]
 topics: [ethics, man-sin, creation-providence]
-related: [TN-0087, TN-0195, TN-0196, TN-0205, TN-0226, TN-0242, TN-0249, TN-0266]
+related: [TN-0087, TN-0195, TN-0196, TN-0205, TN-0226, TN-0242, TN-0249]
 lbcf: "Ch. 4: Of Creation"
 processed: 2026-12-10
 ---

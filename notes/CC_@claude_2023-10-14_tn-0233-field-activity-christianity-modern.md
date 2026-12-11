@@ -9,7 +9,7 @@ source_location: "Liberty MA Christian Apologetics, APOL500"
 raw_file: "(copy)"
 scripture: [Isa 53, Deut 6:4]
 topics: [apologetics, christ, god-trinity]
-related: [TN-0198, TN-0245, TN-0263, TN-0283]
+related: [TN-0198, TN-0245, TN-0283]
 lbcf: "Ch. 2: Of God and of the Holy Trinity; Ch. 8: Of Christ the Mediator"
 processed: 2026-12-10
 ---

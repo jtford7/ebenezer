@@ -44,7 +44,6 @@ Dates marked Est. are best guesses. Undated notebooks use 2025-01-01 as a placeh
 | 2026-04-12 | no | Personal | TN-0063: Acts 1:1-11: the ascension | The promised Spirit, witnesses to the ends of the earth, and Jesus returning the same way he went. | [open](../notes/CC_@claude_2026-04-12_tn-0063-acts-1-1-11.md) |
 | 2026-04-26 | no | Personal | TN-0065: Acts 2:1-41: Pentecost | The Spirit empowers proclamation, Christ is preached clearly, and God saves sinners sovereignly. | [open](../notes/CC_@claude_2026-04-26_tn-0065-acts-2-1-41.md) |
 | 2026-05-10 | no | Classwork | TN-0268: Position: alcohol and Christian liberty (PMN6501) | Drinking is a matter of liberty, but drunkenness is sin. | [open](../notes/CC_@claude_2026-05-10_tn-0268-position-alcohol-christian-liberty.md) |
-| 2026-07-30 | no | Classwork | TN-0273: Salvation and obedience across both Testaments (OTS5120) | One story: the prophets promise a return, a new heart and the poured-out Spirit "in the last days". | [open](../notes/CC_@claude_2026-07-30_tn-0273-salvation-obedience-across-both.md) |
 | 2026-09-06 | no | Personal | TN-0073: Acts 8:9-25: Simon the magician | How do you know someone has really been changed by God? | [open](../notes/CC_@claude_2026-09-06_tn-0073-acts-8-9-25.md) |
 | 2026-11-15 | no | Personal | TN-0079: Galatians 5:16-6:5: walk by the Spirit | Flesh vs. | [open](../notes/CC_@claude_2026-11-15_tn-0079-galatians-5-16-6.md) |
 

@@ -29,10 +29,6 @@ Dates marked Est. are best guesses. Undated notebooks use 2025-01-01 as a placeh
 | 2025-04-01 | yes | Personal | TN-0023: Hebrews 1-6 overview: Christ supreme, warnings, rest, high priest | A chapter-by-chapter outline of Hebrews 1-6: the Son above angels, the warning not to neglect salvation, the necessity of a human Savior and propitiation, Jesus greater… | [open](../notes/CC_@claude_2025-04-01_tn-0023-hebrews-1-6-overview.md) |
 | 2025-06-01 | yes | Personal | TN-0025: Leviticus: The Mosaic Law fulfilled in Jesus | Jacob's most systematic note in this batch: the Mosaic Law fulfilled in Christ. | [open](../notes/CC_@claude_2025-06-01_tn-0025-leviticus-mosaic-law-fulfilled.md) |
 | 2025-11-17 | no | Personal | TN-0290: Acts 15: the Jerusalem council | The council debates circumcision for Gentile converts under the Law of Moses. | [open](../notes/CC_@claude_2025-11-17_tn-0290-acts-15-jerusalem-council.md) |
-| 2026-02-24 | no | Classwork | TN-0274: OTS5110 Old Testament I: lecture outlines and transcripts (course reference) | The course archive for Old Testament I: a book-by-book outline set from Genesis to Samuel. | [open](../notes/CC_@claude_2026-02-24_tn-0274-ots5110-old-testament-i.md) |
-| 2026-03-04 | no | Classwork | TN-0263: "How Many is God?" Block on the Shema, Deuteronomy 6:4-5 (OTS5110) | A response to Daniel Block's article: the Shema is less a statement about God's numerical oneness than a covenant call to exclusive loyalty, "Yahweh alone", which… | [open](../notes/CC_@claude_2026-03-04_tn-0263-how-many-god-block.md) |
-| 2026-06-29 | no | Classwork | TN-0271: Response to Dempster, Dominion and Dynasty (OTS5120) | Evaluates Dempster's whole-Bible reading of the Hebrew Bible, dominion and dynasty from Adam through David to the coming kingdom, especially how he handles the… | [open](../notes/CC_@claude_2026-06-29_tn-0271-response-dempster-dominion-dynasty.md) |
-| 2026-07-30 | no | Classwork | TN-0273: Salvation and obedience across both Testaments (OTS5120) | One story: the prophets promise a return, a new heart and the poured-out Spirit "in the last days". | [open](../notes/CC_@claude_2026-07-30_tn-0273-salvation-obedience-across-both.md) |
 | 2026-10-01 | yes | Personal | TN-0110: Galatians 3:1-29 (study notes) | Receiving the Spirit by faith, Abraham, Christ bearing the curse, not law + Jesus. | [open](../notes/CC_@claude_2026-10-01_tn-0110-galatians-3-1-29.md) |
 | 2026-10-04 | no | Personal | TN-0074: Galatians 3:1-14: by faith, not works of the law | Receiving the Spirit by hearing with faith; Abraham justified by faith; Christ became a curse for us. | [open](../notes/CC_@claude_2026-10-04_tn-0074-galatians-3-1-14.md) |
 | 2026-10-11 | no | Personal | TN-0075: Galatians 3:15-25: the purpose of the law | The promise came before the law; the law as guardian until Christ. | [open](../notes/CC_@claude_2026-10-11_tn-0075-galatians-3-15-25.md) |
@@ -41,13 +37,12 @@ Dates marked Est. are best guesses. Undated notebooks use 2025-01-01 as a placeh
 | 2026-12-10 | no | Personal | TN-0227: My current view: premillennial, post-tribulation rapture (with Piper and Spurgeon) | Not settled as of December 2026; he is still exploring. | [open](../notes/CC_@claude_2026-12-10_tn-0227-my-current-view-premillennial.md) |
 
 ## Shifts and turning points
-- SEBTS 2026 OT work adds whole-Bible reading: Dempster's dominion and dynasty storyline (TN-0271), Sailhamer on the final canonical form (TN-0272), and his own essay that the Testaments are one story of salvation, with the new heart and poured-out Spirit promised by Moses and the prophets and fulfilled at Pentecost (TN-0273, 2026-07-30).
 - Covenant notes are mostly 2025-2026 and cluster in Galatians 3-4 (TN-0075, TN-0076, TN-0110) and Genesis 12 (TN-0082): promise before law, and the law as guardian until Christ.
 - TN-0076 (2026-10-18) includes a credobaptist argument from Galatians 3:27. That connects his covenant theology with his view of baptism, which is the distinctive 1689 point.
 - TN-0227 (2026-12-10): he says his eschatology is rooted in covenant theology, "maybe leaning towards new". Whether that means New Covenant Theology is an open question.
 
 ## Current position
-Latest (Jul-Dec 2026): one story of salvation across both Testaments (TN-0273), with the promise to Abraham fulfilled in Christ and the Mosaic law temporary. That is consistent with LBCF 7.3 in outline.
+See the timeline above for his notes on covenant so far.
 
 ## Not yet addressed by Jacob
 - Covenant of works and covenant of grace by name (LBCF 7)

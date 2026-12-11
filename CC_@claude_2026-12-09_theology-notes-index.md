@@ -70,10 +70,10 @@ Undated notebooks use 2025-01-01 as a placeholder and are marked (undated).
 | TN-0252 | 2024-06-16 | no | Classwork | Interviewing an LDS member (APOL525) | apologetics, mission-evangelism | [open](notes/CC_@claude_2024-06-16_tn-0252-interviewing-lds-member-apol525.md) |
 | TN-0254 | 2024-06-29 | no | Classwork | My personal theodicy: philosophical, theological, biblical and practical (APOL620) | suffering, apologetics, creation-providence | [open](notes/CC_@claude_2024-06-29_tn-0254-my-personal-theodicy-philosophical.md) |
 | TN-0253 | 2024-06-30 | no | Classwork | A Christian apologetic response to Islam (APOL525, 2024 version) | apologetics, christ, god-trinity | [open](notes/CC_@claude_2024-06-30_tn-0253-christian-apologetic-response-islam.md) |
-| TN-0195 | 2024-07-02 | no | Personal | The Problem of Evil (APOL620 paper) | apologetics, suffering, creation-providence, god-trinity, man-sin | [open](notes/CC_@claude_2024-07-02_tn-0195-problem-evil-apol620-paper%20(1).md) |
+| TN-0195 | 2024-07-02 | no | Personal | The Problem of Evil (APOL620 paper) | apologetics, suffering, creation-providence, god-trinity, man-sin | [open](notes/CC_@claude_2024-07-02_tn-0195-problem-evil-apol620-paper.md) |
 | TN-0255 | 2024-07-21 | no | Classwork | Christianity and the state: a personal manifesto (THEO650) | ethics, church, mission-evangelism | [open](notes/CC_@claude_2024-07-21_tn-0255-christianity-state-personal-manifesto.md) |
 | TN-0256 | 2024-08-11 | no | Classwork | Is human life a human person? The unborn from conception (THEO650 research paper) | ethics, man-sin, creation-providence | [open](notes/CC_@claude_2024-08-11_tn-0256-human-life-human-person.md) |
-| TN-0196 | 2024-08-16 | no | Personal | God's Sovereignty (APOL679 capstone paper) | god-trinity, creation-providence, salvation, apologetics, suffering | [open](notes/CC_@claude_2024-08-16_tn-0196-god-sovereignty-apol679-capstone%20(1).md) |
+| TN-0196 | 2024-08-16 | no | Personal | God's Sovereignty (APOL679 capstone paper) | god-trinity, creation-providence, salvation, apologetics, suffering | [open](notes/CC_@claude_2024-08-16_tn-0196-god-sovereignty-apol679-capstone.md) |
 | TN-0257 | 2024-08-17 | no | Classwork | The life and ministry of Billy Graham (THEO650 reflection) | mission-evangelism, church | [open](notes/CC_@claude_2024-08-17_tn-0257-life-ministry-billy-graham.md) |
 | TN-0206 | 2024-08-19 | no | Personal | Verses for defending Jesus in apologetic conversations | apologetics, christ | [open](notes/CC_@claude_2024-08-19_tn-0206-verses-defending-jesus-apologetic.md) |
 | TN-0216 | 2024-08-19 | yes | Personal | How do we get to Heaven? Is there an answer? | salvation, christian-life-sanctification | [open](notes/CC_@claude_2024-08-19_tn-0216-how-do-we-get.md) |
@@ -280,19 +280,15 @@ Undated notebooks use 2025-01-01 as a placeholder and are marked (undated).
 | TN-0261 | 2026-02-16 | no | Classwork | Ten Who Changed the World: five insights on missionaries | mission-evangelism, prayer, suffering | [open](notes/CC_@claude_2026-02-16_tn-0261-ten-who-changed-world.md) |
 | TN-0057 | 2026-02-22 | no | Personal | 1 Kings 19:1-18: Elijah's despair and the still small voice | suffering, god-trinity | [open](notes/CC_@claude_2026-02-22_tn-0057-1-kings-19-1.md) |
 | TN-0262 | 2026-02-24 | no | Classwork | My statement on ministry calling (SEBTS) | mission-evangelism, church, christian-life-sanctification | [open](notes/CC_@claude_2026-02-24_tn-0262-my-statement-ministry-calling.md) |
-| TN-0274 | 2026-02-24 | no | Classwork | OTS5110 Old Testament I: lecture outlines and transcripts (course reference) | scripture, covenant-theology | [open](notes/CC_@claude_2026-02-24_tn-0274-ots5110-old-testament-i.md) |
 | TN-0058 | 2026-03-01 | no | Personal | Acts 8:1-8: scattered and preaching | mission-evangelism, church | [open](notes/CC_@claude_2026-03-01_tn-0058-acts-8-1-8.md) |
-| TN-0263 | 2026-03-04 | no | Classwork | "How Many is God?" Block on the Shema, Deuteronomy 6:4-5 (OTS5110) | god-trinity, covenant-theology, christian-life-sanctification | [open](notes/CC_@claude_2026-03-04_tn-0263-how-many-god-block.md) |
 | TN-0059 | 2026-03-08 | no | Personal | John 12:1-8: Mary anoints Jesus | christ, christian-life-sanctification | [open](notes/CC_@claude_2026-03-08_tn-0059-john-12-1-8.md) |
 | TN-0060 | 2026-03-15 | no | Personal | Luke 22:39-46: Gethsemane | christ, prayer, suffering | [open](notes/CC_@claude_2026-03-15_tn-0060-luke-22-39-46.md) |
 | TN-0061 | 2026-03-22 | no | Personal | Luke 23:32-43: the thief on the cross | christ, salvation | [open](notes/CC_@claude_2026-03-22_tn-0061-luke-23-32-43.md) |
 | TN-0062 | 2026-03-29 | no | Personal | Luke 19:28-44: triumphal entry and Jesus weeps over Jerusalem | christ, eschatology | [open](notes/CC_@claude_2026-03-29_tn-0062-luke-19-28-44.md) |
 | TN-0264 | 2026-04-05 | no | Classwork | Personal development plan (SEBTS) | christian-life-sanctification, prayer | [open](notes/CC_@claude_2026-04-05_tn-0264-personal-development-plan-sebts.md) |
-| TN-0265 | 2026-04-09 | no | Classwork | Book review: From the Study to the Pulpit (Moseley) (OTS5110) | scripture, church | [open](notes/CC_@claude_2026-04-09_tn-0265-book-review-from-study.md) |
 | TN-0063 | 2026-04-12 | no | Personal | Acts 1:1-11: the ascension | christ, holy-spirit, eschatology | [open](notes/CC_@claude_2026-04-12_tn-0063-acts-1-1-11.md) |
 | TN-0064 | 2026-04-19 | no | Personal | Acts 1:12-26: waiting and choosing Matthias | church, prayer | [open](notes/CC_@claude_2026-04-19_tn-0064-acts-1-12-26.md) |
 | TN-0065 | 2026-04-26 | no | Personal | Acts 2:1-41: Pentecost | holy-spirit, salvation, baptism | [open](notes/CC_@claude_2026-04-26_tn-0065-acts-2-1-41.md) |
-| TN-0266 | 2026-05-01 | no | Classwork | One-line chapter summaries, Genesis through Samuel (OTS5110) | scripture | [open](notes/CC_@claude_2026-05-01_tn-0266-one-line-chapter-summaries.md) |
 | TN-0066 | 2026-05-03 | no | Personal | Acts 2:42-47: the early church's devotion | church, lords-supper, prayer | [open](notes/CC_@claude_2026-05-03_tn-0066-acts-2-42-47.md) |
 | TN-0267 | 2026-05-06 | no | Classwork | Pastoral ministry essay: what a pastor is and does (SEBTS) | church, christian-life-sanctification | [open](notes/CC_@claude_2026-05-06_tn-0267-pastoral-ministry-essay-what.md) |
 | TN-0067 | 2026-05-10 | no | Personal | Psalm 127: unless the Lord builds the house | creation-providence, ethics | [open](notes/CC_@claude_2026-05-10_tn-0067-psalm-127-unless-lord.md) |
@@ -301,11 +297,8 @@ Undated notebooks use 2025-01-01 as a placeholder and are marked (undated).
 | TN-0270 | 2026-05-10 | no | Classwork | Position: baptism and church membership (PMN6501) | baptism, church | [open](notes/CC_@claude_2026-05-10_tn-0270-position-baptism-church-membership.md) |
 | TN-0068 | 2026-05-17 | no | Personal | Acts 3: healing at the Beautiful Gate | christ, salvation | [open](notes/CC_@claude_2026-05-17_tn-0068-acts-3-healing-at.md) |
 | TN-0069 | 2026-06-28 | yes | Personal | Acts 6:1-7: choosing the seven | church | [open](notes/CC_@claude_2026-06-28_tn-0069-acts-6-1-7.md) |
-| TN-0271 | 2026-06-29 | no | Classwork | Response to Dempster, Dominion and Dynasty (OTS5120) | scripture, covenant-theology, eschatology, christ | [open](notes/CC_@claude_2026-06-29_tn-0271-response-dempster-dominion-dynasty.md) |
-| TN-0272 | 2026-07-09 | no | Classwork | Response to Sailhamer, Bar-Efrat, Muilenburg and McKenzie (OTS5120) | scripture | [open](notes/CC_@claude_2026-07-09_tn-0272-response-sailhamer-bar-efrat.md) |
 | TN-0070 | 2026-07-26 | no | Personal | Psalm 131: a calmed and quieted soul | christian-life-sanctification, suffering | [open](notes/CC_@claude_2026-07-26_tn-0070-psalm-131-calmed-quieted.md) |
 | TN-0108 | 2026-07-30 | yes | Personal | 1 John 5:1-21: overcoming the world (+ 1 Thess 5 outline) | salvation, christian-life-sanctification | [open](notes/CC_@claude_2026-07-30_tn-0108-1-john-5-1.md) |
-| TN-0273 | 2026-07-30 | no | Classwork | Salvation and obedience across both Testaments (OTS5120) | covenant-theology, salvation, holy-spirit, eschatology | [open](notes/CC_@claude_2026-07-30_tn-0273-salvation-obedience-across-both.md) |
 | TN-0109 | 2026-08-01 (undated) | yes | Personal | Deuteronomy 30:11-20: choose life; Romans 12; 1 Peter 3 | salvation, christian-life-sanctification, church | [open](notes/CC_@claude_2026-08-01_tn-0109-deuteronomy-30-11-20.md) |
 | TN-0071 | 2026-08-02 | no | Personal | Acts 6:8-15: Stephen seized | mission-evangelism, suffering | [open](notes/CC_@claude_2026-08-02_tn-0071-acts-6-8-15.md) |
 | TN-0258 | 2026-08-04 | no | Classwork | Defending biblical Christianity in response to Islam (2026 revision) | apologetics, christ, god-trinity, mission-evangelism | [open](notes/CC_@claude_2026-08-04_tn-0258-defending-biblical-christianity-response.md) |
