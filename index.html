@@ -9,16 +9,20 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="alternate icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#1F2B3A">
+  <meta name="theme-color" content="#141C26">
+  <meta name="color-scheme" content="dark">
   <style>
-    :root { color-scheme: light dark; --ink:#1F2B3A; --stone:#E4D3AE; --gold:#F2B84B; }
+    :root { color-scheme: dark; --ink:#1F2B3A; --bg:#141C26; --text:#E8E1D2; --stone:#E4D3AE; --gold:#F2B84B; }
+    html, body { background: var(--bg); color: var(--text); }
+    h1, h2 { color: var(--stone); }
+    a { color: var(--stone); text-decoration-color: var(--gold); }
+    a:hover { color: var(--gold); }
     body { font: 17px/1.6 Georgia, "Times New Roman", serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; }
     header { display:flex; gap:1rem; align-items:center; }
     header img { width:64px; height:64px; }
     h1 { margin:0; font-size:2rem; }
     .verse { font-style: italic; opacity:.8; }
     ul { columns: 2; padding-left: 1.1rem; }
-    a { color: inherit; }
   </style>
 </head>
 <body>
