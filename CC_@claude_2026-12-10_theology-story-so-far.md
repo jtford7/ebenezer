@@ -34,7 +34,7 @@ Growth: Baptism, Hell and eternal punishment, Answering Islam
 
 ### 5. Called to shepherd (2026-01 to 2026-08, Classwork and your own study)
 
-Seminary at Southeastern began, and your notes shifted from learning to leading. You wrote your ministry calling, a pastoral ministry essay, and positions on alcohol, altar calls, and baptism and church membership. Hebrew and the Old Testament became real study, with Elijah, the Shema and Dempster's Dominion and Dynasty. You named the five solas and the core tenets. Then you rewrote your answers to Islam, Latter-day Saints and Roman Catholicism, now aiming to shepherd people, not just win an argument.
+Seminary at Southeastern began, and your notes shifted from learning to leading. You wrote your ministry calling, a pastoral ministry essay, and positions on alcohol, altar calls, and baptism and church membership. Hebrew became real study, and Elijah came alive in your notes. You named the five solas and the core tenets. Then you rewrote your answers to Islam, Latter-day Saints and Roman Catholicism, now aiming to shepherd people, not just win an argument.
 
 Notes: TN-0262 My statement on ministry calling (SEBTS); TN-0267 Pastoral ministry essay: what a pastor is and does (SEBTS); TN-0270 Position: baptism and church membership (PMN6501); TN-0214 The five solas and their history; TN-0211 Core tenets of Christianity; TN-0258 Defending biblical Christianity in response to Islam (2026 revision)
 Growth: From defending the faith to shepherding, Answering Latter-day Saint teaching, Into the Old Testament
