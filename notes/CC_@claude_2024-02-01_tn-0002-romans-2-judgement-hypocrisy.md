@@ -1,6 +1,6 @@
 ---
 id: TN-0002
-title: "Romans 2: Judgement, hypocrisy, and the heart"
+title: "Romans 2: Judgment, hypocrisy, and the heart"
 date: 2024-02-01
 date_estimated: true
 date_precision: unknown
@@ -14,7 +14,7 @@ lbcf: "Ch. 11: Of Justification; Ch. 19: Of the Law of God"
 processed: 2026-12-10
 ---
 
-# TN-0002: Romans 2: Judgement, hypocrisy, and the heart
+# TN-0002: Romans 2: Judgment, hypocrisy, and the heart
 
 Date: 2024-02-01 (written by Jacob, estimated) · Processed 2026-12-10 by Theologian (Grok Bot), drafted by Claude
 
@@ -38,7 +38,7 @@ Date note: Undated. Follows the Romans 1 page, before page 4 (dated 2/25/24).
 > [margin numbers 1, 2, 3 beside the three sections]
 
 ## Summary
-Romans 2 on hypocrisy and judging, God's kindness leading to repentance, God's impartial judgement, and circumcision of the heart. Jacob stresses that God's approval comes from a changed heart, not outward appearance.
+Romans 2 on hypocrisy and judging, God's kindness leading to repentance, God's impartial judgment, and circumcision of the heart. Jacob stresses that God's approval comes from a changed heart, not outward appearance.
 
 ## Open questions
 - "Those who follow the Law will be justified in it" (2:12-29) sits next to TN-0001 and TN-0003, where justification is by faith, not works of the Law. Do you read Rom 2:13 as a real path to justification, a hypothetical standard no one meets, or a description of believers' Spirit-given obedience? Worth a note in your own words.

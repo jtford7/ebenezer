@@ -42,7 +42,7 @@ Dates marked Est. are best guesses. Undated notebooks use 2025-01-01 as a placeh
 - Providence in narrative (widow of Zarephath, Psalm 127) and in Ecclesiastes 3 (TN-0194, 2026-09-13).
 
 ## Current position
-Latest (Sept 2026): God orders times and seasons, and labour without him is vain.
+Latest (Sept 2026): God orders times and seasons, and labor without him is vain.
 
 ## Not yet addressed by Jacob
 - Creation account and its interpretation

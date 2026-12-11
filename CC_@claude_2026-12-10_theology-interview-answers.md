@@ -24,7 +24,7 @@ Great question. So the way that I view atonement is that it is only for Christia
 
 **Note:** TN-0298, Where I stand: the law and the new covenant
 
-**Summary:** Jacob holds new covenant theology, still growing: the Mosaic covenant ended at the cross and believers are under the law of Christ (Galatians; 2 Corinthians 5:17). The moral law of the Ten Commandments still stands, carried into the new covenant. The Sabbath is fulfilled in Christ: he is our rest, so we honour the Sabbath by resting in him, anywhere and anytime, because he tabernacles with us. Keeping the Lord's Day is good, but not law. A line he took from a Greenhouse Worship set on Matthew 11: 'rest isn't the absence of work; it's the presence of Christ.'
+**Summary:** Jacob holds new covenant theology, still growing: the Mosaic covenant ended at the cross and believers are under the law of Christ (Galatians; 2 Corinthians 5:17). The moral law of the Ten Commandments still stands, carried into the new covenant. The Sabbath is fulfilled in Christ: he is our rest, so we honor the Sabbath by resting in him, anywhere and anytime, because he tabernacles with us. Keeping the Lord's Day is good, but not law. A line he took from a Greenhouse Worship set on Matthew 11: 'rest isn't the absence of work; it's the presence of Christ.'
 
 **Passages:** Gal 5:1-6, Gal 6:2, 1 Cor 9:21, 2 Cor 5:17, Exod 20:1-17, Matt 11:28-30, Col 2:16-17, Heb 4:9-10, John 1:14
 
@@ -63,9 +63,9 @@ Clarification (Jacob, spoken): I understand him to be that based off his teachin
 
 ## I4. Do you hold your idea of 'retroactive salvation', that Christ brought the faithful dead from Sheol to heaven?
 
-**Note:** TN-0299, The cross at the centre of time (firm); where the faithful dead waited (exploring)
+**Note:** TN-0299, The cross at the center of time (firm); where the faithful dead waited (exploring)
 
-**Summary:** Firm: the cross is the centre point of history. Everyone before it walked toward the cross and everyone after looks back to it; because God is not bound by our time, Christ's blood atones in both directions, 'period, end of story'. Open and up for discussion: where and how long the dead wait, who is waiting and for what. Jacob is exploring Abraham's bosom (Luke 16), Christ bringing out the faithful dead (Ephesians 4:8-10, 1 Peter 3:18-20), and whether time after death feels like ours (Revelation 6:9-11; even the thousand years). He throws out the 'flash' idea as a possibility, not a view he holds. He rejects purgatory.
+**Summary:** Firm: the cross is the center point of history. Everyone before it walked toward the cross and everyone after looks back to it; because God is not bound by our time, Christ's blood atones in both directions, 'period, end of story'. Open and up for discussion: where and how long the dead wait, who is waiting and for what. Jacob is exploring Abraham's bosom (Luke 16), Christ bringing out the faithful dead (Ephesians 4:8-10, 1 Peter 3:18-20), and whether time after death feels like ours (Revelation 6:9-11; even the thousand years). He throws out the 'flash' idea as a possibility, not a view he holds. He rejects purgatory.
 
 **Passages:** Luke 16:19-31, Eph 4:8-10, 1 Pet 3:18-20, Gal 3:6-14, Matt 17:1-8, Exod 3:1-6, Rom 3:25-26, Heb 9:15, Rev 6:9-11, Luke 20:37-38
 

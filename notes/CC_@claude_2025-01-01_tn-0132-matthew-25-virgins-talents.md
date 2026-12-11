@@ -83,4 +83,4 @@ Speaker / setting: Personal reading journal
 Two groups, no middle ground; stewardship of what God entrusts; the Son on his glorious throne for judgment.
 
 ## Open questions
-- "He currently is on a 'throne of grace', He will move to judgement" borrows Heb 4:16. Did you mean Christ's present intercession and future judgment?
+- "He currently is on a 'throne of grace', He will move to judgment" borrows Heb 4:16. Did you mean Christ's present intercession and future judgment?

@@ -38,7 +38,7 @@ Dates marked Est. are best guesses. Undated notebooks use 2025-01-01 as a placeh
 
 ## Shifts and turning points
 - PMN6501 (TN-0270, 2026-05-10): baptism does not save but marks entry into the church. An unbaptized church member is "a contradiction". The Acts series (TN-0277, TN-0283, TN-0285, TN-0291, TN-0294, 2025) works through Acts 2:38, the Spirit before baptism in Acts 10, household baptisms, and the formula "in Jesus' name".
-- Early notes (TN-0039, TN-0084) lay out what baptism is, why to be baptised, and immersion. TN-0084 includes a "Baby Baptism - Dedication" line.
+- Early notes (TN-0039, TN-0084) lay out what baptism is, why to be baptized, and immersion. TN-0084 includes a "Baby Baptism - Dedication" line.
 - TN-0039 uses the word "sacraments". The 1689 LBCF prefers "ordinances" (Ch. 28), though some Reformed Baptists use both. Ask which term he wants.
 - TN-0076 (2026-10-18) gives a credobaptist argument with claims about church fathers and the meaning of baptizo. Those claims are unverified.
 

@@ -63,5 +63,5 @@ Believer's baptism by immersion as obedience and public profession, not a cause 
 
 ## Open questions
 - You call baptism and communion "2 sacraments" (and quote Augustine). LBCF 28 calls them "ordinances". Is that a deliberate word choice or the speaker's?
-- "Sin's are washed away as soon as you call on the Lord" and, on the sticky note, "We escape the Judgement of God through Baptism". The same notes say baptism "does not save you". Was the second line the speaker's point about what baptism pictures (1 Pet 3:21)?
+- "Sin's are washed away as soon as you call on the Lord" and, on the sticky note, "We escape the Judgment of God through Baptism". The same notes say baptism "does not save you". Was the second line the speaker's point about what baptism pictures (1 Pet 3:21)?
 - The sticky note is dated only "5/19". Which year?

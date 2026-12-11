@@ -54,7 +54,7 @@ Undated notebooks use 2025-01-01 as a placeholder and are marked (undated).
 | TN-0182 | 2024-01-14 | no | Personal | Matthew 12:1-8: I desire mercy | christian-life-sanctification, ethics | [open](notes/CC_@claude_2024-01-14_tn-0182-matthew-12-1-8.md) |
 | TN-0244 | 2024-01-22 | no | Classwork | Faith and reason reflection journals 1-8 (APOL550) | apologetics, christian-life-sanctification | [open](notes/CC_@claude_2024-01-22_tn-0244-faith-reason-reflection-journals.md) |
 | TN-0001 | 2024-02-01 (undated) | yes | Personal | Romans 1: Paul's call, the gospel, and God's wrath | salvation, man-sin, scripture | [open](notes/CC_@claude_2024-02-01_tn-0001-romans-1-paul-call.md) |
-| TN-0002 | 2024-02-01 (undated) | yes | Personal | Romans 2: Judgement, hypocrisy, and the heart | man-sin, salvation, covenant-theology | [open](notes/CC_@claude_2024-02-01_tn-0002-romans-2-judgement-hypocrisy.md) |
+| TN-0002 | 2024-02-01 (undated) | yes | Personal | Romans 2: Judgment, hypocrisy, and the heart | man-sin, salvation, covenant-theology | [open](notes/CC_@claude_2024-02-01_tn-0002-romans-2-judgment-hypocrisy.md) |
 | TN-0003 | 2024-02-01 (undated) | yes | Personal | Romans 3: Righteousness upheld, justification through faith | salvation, man-sin, god-trinity | [open](notes/CC_@claude_2024-02-01_tn-0003-romans-3-righteousness-upheld.md) |
 | TN-0242 | 2024-02-02 | no | Classwork | Reason and worship (APOL550 final paper) | apologetics, christian-life-sanctification | [open](notes/CC_@claude_2024-02-02_tn-0242-reason-worship-apol550-final.md) |
 | TN-0246 | 2024-02-10 | no | Classwork | Method of Christ journal: atonement, its extent, and repentance (THEO530) | salvation, christ | [open](notes/CC_@claude_2024-02-10_tn-0246-method-christ-journal-atonement.md) |

@@ -20,7 +20,7 @@ Growth: Who does the work in conversion?, The rapture and the tribulation
 
 ### 3. Living it out (2025-02 to 2025-07, Your own study)
 
-You slowed down and went verse by verse through Ephesians. The focus moved from who Christ is to what life in him looks like: the dividing wall torn down, one body, the new self, anger and forgiveness, marriage, children, and the armour of God. You wrote your testimony as 'the worst of sinners', faced suffering through Job, and saw in Haggai and Leviticus that Jesus fulfils the law.
+You slowed down and went verse by verse through Ephesians. The focus moved from who Christ is to what life in him looks like: the dividing wall torn down, one body, the new self, anger and forgiveness, marriage, children, and the armor of God. You wrote your testimony as 'the worst of sinners', faced suffering through Job, and saw in Haggai and Leviticus that Jesus fulfils the law.
 
 Notes: TN-0016 Ephesians 2:1-10: Dead on arrival, but God, saved by grace through faith; TN-0017 Ephesians 2:11-22: The dividing wall torn down, one new man, built together; TN-0019 Ephesians 4:1-6: Walk worthy, one body, all denominations in the big C Church; TN-0021 Ephesians 4:17-24: No duplicity, the new self; TN-0010 Testimony: the worst of sinners, God is patient, present, capable; TN-0026 Job: suffering and God's sovereignty; TN-0024 Haggai 2:10-19: Defilement is contagious, holiness is not; clean hearts; TN-0025 Leviticus: The Mosaic Law fulfilled in Jesus
 Growth: Into the Old Testament
@@ -48,7 +48,7 @@ Growth: Covenant theology, The rapture and the tribulation, Hell and eternal pun
 
 ## Threads I grabbed onto
 
-### Christ at the centre
+### Christ at the center
 
 After January 2025, Christ became the lens for everything else. You later read Leviticus as fulfilled in Jesus, Genesis 3 as the promised seed, and Genesis 12 as the one who blesses the nations. The Gospels changed how you read the Old Testament.
 
