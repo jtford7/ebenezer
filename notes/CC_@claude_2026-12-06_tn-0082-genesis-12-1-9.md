@@ -45,7 +45,7 @@ Speaker / setting: KTC, David Gladney
 >   8-9, Abram settles in the land that God called him to.
 
 ## Summary
-Reading the OT for "the promised one": not Cain, Adam's line or Noah, but Abram's seed. God's call, his promises after Babel, and fulfilment in Jesus.
+Reading the OT for "the promised one": not Cain, Adam's line or Noah, but Abram's seed. God's call, his promises after Babel, and fulfillment in Jesus.
 
 ## Open questions
 - None yet.

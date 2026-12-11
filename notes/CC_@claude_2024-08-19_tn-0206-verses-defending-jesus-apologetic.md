@@ -70,7 +70,7 @@ Speaker / setting: Discord forum post (pasted by Jacob into chat 2026-12-10); ve
 > <9> The heart is deceitful above all things, and desperately sick; who can understand it?
 
 ## Summary
-A list of eight verses for defending Jesus: no other god (Isa 43:10), testing false prophets by fruit and fulfilment, Jesus as great high priest, "before Abraham was, I am", "It is finished", and the deceitful heart.
+A list of eight verses for defending Jesus: no other god (Isa 43:10), testing false prophets by fruit and fulfillment, Jesus as great high priest, "before Abraham was, I am", "It is finished", and the deceitful heart.
 
 ## Open questions
 - None yet.

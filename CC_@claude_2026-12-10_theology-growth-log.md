@@ -90,7 +90,7 @@ Passages: Jer 31:31-34, Matt 28:19, Rom 6:3-4, Col 2:11-12
 
 - 2025-08-06, TN-0087 Ecclesiastes 3:1-15: a time for everything: On Ecclesiastes 3 you remind yourself to spend more time in the Old Testament.
 
-**What Claude sees:** A reminder you wrote to yourself in 2025 became a seminary year. Your 2026 notes read the Old Testament as promise and the New as its fulfilment, which also explains your growing interest in covenant theology.
+**What Claude sees:** A reminder you wrote to yourself in 2025 became a seminary year. Your 2026 notes read the Old Testament as promise and the New as its fulfillment, which also explains your growing interest in covenant theology.
 
 Passages: Luke 24:27, Rom 15:4
 
