@@ -112,4 +112,69 @@ Your 'I was saved when' note outlines salvation in general. Your own story would
 
 Related: TN-0218
 
+Answer: TN-0309, Where I stand: my salvation story
+## I15. What does it mean that people are made in God's image, and what does that change about how you treat someone?
+
+Made in his image has only 2 notes, yet it sits under your views on ethics, sin and mission.
+
+Answer: TN-0310, Where I stand: made in God's image
+
+## I16. How do you read the thousand years in Revelation 20: before Christ returns, after, or the present age?
+
+You've moved to a post-tribulation view, but the millennium has only 2 notes. The two usually go together.
+
+Answer: (not yet)
+
+## I17. How would you explain who Jesus is to a Muslim friend, or to a Jewish friend? Where would you start?
+
+Islam and Judaism are your thinnest apologetics areas, with 3 and 2 notes.
+
+Answer: TN-0311, Where I stand: explaining Jesus to Jewish and Muslim friends
+
+## I18. Which ideas in today's culture pull hardest against the gospel, and how do you answer them?
+
+Worldviews and culture has 1 note. You likely talk about this far more than you've written.
+
+Answer: TN-0312, Where I stand: love, autonomy and the culture
+
+## I19. How do you pray and grieve when God seems silent?
+
+Lament has 1 note under prayer and 2 under suffering.
+
+Answer: TN-0313, Where I stand: praying when God seems silent
+
+## I20. Where do you stand on abortion, the death penalty and care for the poor, and what ties them together for you?
+
+Life and justice has 3 notes.
+
+Answer: TN-0314, Where I stand: life, law and the poor
+
+## I21. What does your own time with God look like week to week, and what has helped it last?
+
+Habits of grace has 3 notes, though your notes show a steady habit of study.
+
+Answer: (not yet)
+
+## I22. Who should come to the Lord's Supper, and how often should a church take it?
+
+Your answer on I7 covers what happens at the table. Who comes and how often have 2 notes each.
+
+Answer: (not yet)
+
+## I23. Does baptism take the place of circumcision as the sign of the covenant?
+
+It's where your views on covenant and baptism meet, with 4 notes.
+
+Answer: (not yet)
+
+## I24. Why do you hold to 66 books, and how would you answer someone who asks about the Apocrypha?
+
+Which books belong has 1 note: your point, from Wesley Huff, that Protestants kept an older canon.
+
+Answer: (not yet)
+
+## I25. Who is the Holy Spirit to you: how do you think of him as a person, and how do you relate to him day to day?
+
+Your Holy Spirit notes are mostly about Pentecost and the gifts. Who the Spirit is has 9.
+
 Answer: (not yet)
